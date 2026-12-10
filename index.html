@@ -192,9 +192,7 @@
   <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 bg-transparent">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
 
-      <!-- Logo Oficial AQUOCAR (Header)
-           INSTRUCCIÓN: Coloca tu archivo "logo.jpg" en la misma carpeta que este index.html
-           o cambia el atributo src="logo.jpg" por la ruta/URL de tu imagen oficial. -->
+      <!-- Logo Oficial AQUOCAR (Header) -->
       <div class="flex items-center gap-3">
         <a href="#inicio" class="group flex items-center gap-3.5 focus:outline-none">
           <div
@@ -217,6 +215,7 @@
         <a href="#inicio" class="text-white hover:text-[#CE93D8] transition-colors py-2">Inicio</a>
         <a href="#nosotros" class="text-gray-200 hover:text-[#CE93D8] transition-colors py-2">Nosotros</a>
         <a href="#producto" class="text-gray-200 hover:text-[#CE93D8] transition-colors py-2">Producto</a>
+        <a href="#caracteristicas" class="text-gray-200 hover:text-[#CE93D8] transition-colors py-2">Características</a>
         <a href="#filosofia" class="text-gray-200 hover:text-[#CE93D8] transition-colors py-2">Filosofía</a>
         <a href="#proveedores" class="text-gray-200 hover:text-[#CE93D8] transition-colors py-2">Proveedores</a>
         <a href="#contacto" class="text-gray-200 hover:text-[#CE93D8] transition-colors py-2">Contacto</a>
@@ -238,6 +237,8 @@
         class="mobile-nav-link block py-2.5 text-base font-medium text-gray-200 hover:text-[#CE93D8] border-b border-white/10">Nosotros</a>
       <a href="#producto"
         class="mobile-nav-link block py-2.5 text-base font-medium text-gray-200 hover:text-[#CE93D8] border-b border-white/10">Producto</a>
+      <a href="#caracteristicas"
+        class="mobile-nav-link block py-2.5 text-base font-medium text-gray-200 hover:text-[#CE93D8] border-b border-white/10">Características</a>
       <a href="#filosofia"
         class="mobile-nav-link block py-2.5 text-base font-medium text-gray-200 hover:text-[#CE93D8] border-b border-white/10">Filosofía</a>
       <a href="#proveedores"
@@ -251,23 +252,18 @@
        2. HERO SECTION (INICIO)
   ========================================================== -->
   <section id="inicio" class="relative min-h-screen flex items-center justify-center pt-24 pb-16 overflow-hidden">
-    <!-- Imagen de fondo de auto de lujo + Degradado negro (#1A1A1A) a morado oscuro (#4A148C) -->
     <div class="absolute inset-0 z-0">
       <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1920&q=80"
         alt="Auto deportivo de lujo brillante" class="w-full h-full object-cover object-center opacity-30 scale-105"
         onerror="this.style.display='none'" />
       <div class="absolute inset-0 bg-gradient-to-br from-[#1A1A1A] via-[#1A1A1A]/90 to-[#4A148C]/85"></div>
       <div class="absolute inset-0 luxury-grid-bg opacity-40"></div>
-      <!-- Halo de luz morado -->
       <div
         class="absolute -bottom-32 left-1/2 -translate-x-1/2 w-[650px] h-[320px] bg-[#6A1B9A]/35 blur-[130px] rounded-full pointer-events-none">
       </div>
     </div>
 
     <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <!-- Logo Oficial AQUOCAR (Banner Principal)
-           INSTRUCCIÓN: Coloca tu archivo "logo.jpg" en la misma carpeta que este index.html
-           o cambia el atributo src="logo.jpg" por la ruta/URL de tu imagen oficial. -->
       <div class="hero-animate-1 flex flex-col items-center justify-center mb-8">
         <div
           class="relative rounded-3xl overflow-hidden border-2 border-[#CE93D8]/50 shadow-purple-glow max-w-lg w-full bg-[#4A148C]">
@@ -277,20 +273,17 @@
         </div>
       </div>
 
-      <!-- Título Grande Playfair Display -->
       <h1
         class="hero-animate-2 font-display font-extrabold text-5xl sm:text-7xl md:text-8xl tracking-tight text-white mb-6 drop-shadow-lg">
         AQUOCAR
       </h1>
 
-      <!-- Subtítulo -->
       <p
         class="hero-animate-3 text-lg sm:text-2xl md:text-3xl text-gray-200 font-light max-w-3xl mx-auto leading-relaxed mb-10">
         Shampoo premium para autos exigentes.
         <span class="block sm:inline font-medium text-[#CE93D8] mt-1 sm:mt-0">Brillo de 5 estrellas.</span>
       </p>
 
-      <!-- Botón CTA -->
       <div class="hero-animate-4 flex flex-col sm:flex-row items-center justify-center gap-4">
         <a href="#producto"
           class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#6A1B9A] hover:bg-white text-white hover:text-[#6A1B9A] font-semibold text-base sm:text-lg px-9 py-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-purple-glow border border-[#CE93D8]/40">
@@ -324,7 +317,6 @@
             La ciencia del cuidado automotriz en cada gota
           </h2>
 
-          <!-- Etimología visual AQUA + CAR -->
           <div class="flex flex-wrap items-center gap-3 mb-7">
             <div class="bg-[#111111] border border-[#6A1B9A] px-4 py-2.5 rounded-xl">
               <span class="font-display font-bold text-[#CE93D8] text-lg">AQUA</span>
@@ -346,7 +338,6 @@
             de 5 estrellas respaldado por una estructura operativa eficiente.
           </p>
 
-          <!-- Psicología del Color (Extraída de la Presentación Corporativa) -->
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 mb-8">
             <div class="bg-[#111111] border border-[#6A1B9A] rounded-2xl p-4">
               <div class="flex items-center gap-2 mb-1.5">
@@ -371,7 +362,6 @@
             </div>
           </div>
 
-          <!-- Indicadores destacados -->
           <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10">
             <div>
               <div class="font-display font-bold text-2xl sm:text-3xl text-[#CE93D8]">100%</div>
@@ -393,7 +383,6 @@
         <div class="lg:col-span-6 reveal-right">
           <div
             class="relative rounded-3xl overflow-hidden border border-[#6A1B9A]/60 shadow-purple-glow bg-gradient-to-br from-[#241033] via-[#1A1A1A] to-[#111111] p-6 sm:p-10">
-            <!-- Imagen de auto brillante con overlay elegante -->
             <div class="relative rounded-2xl overflow-hidden aspect-[4/3] mb-6">
               <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=1000&q=80"
                 alt="Lavado detallado y brillo espejo en automóvil"
@@ -401,7 +390,6 @@
                 onerror="this.src='https://placehold.co/800x600/4A148C/FFFFFF?text=AQUOCAR+5+Estrellas'" />
               <div class="absolute inset-0 bg-gradient-to-t from-[#1A1A1A] via-transparent to-[#6A1B9A]/30"></div>
 
-              <!-- Etiqueta flotante del frasco AQUOCAR -->
               <div
                 class="absolute bottom-4 left-4 right-4 bg-[#1A1A1A]/90 backdrop-blur-md border border-[#CE93D8]/40 rounded-2xl p-4 flex items-center justify-between">
                 <div class="flex items-center gap-3.5">
@@ -436,15 +424,124 @@
   </section>
 
   <!-- =========================================================
-       4. PRODUCTO Y CARACTERÍSTICAS
+       4. NUEVO APARTADO: PRODUCTO (IMAGEN DEL PRODUCTO Y TARJETA)
   ========================================================== -->
-  <section id="producto" class="py-24 bg-[#111111] relative border-t border-white/5">
+  <section id="producto" class="py-24 bg-[#111111] relative border-t border-white/5 overflow-hidden">
+    <!-- Resplandor de fondo -->
+    <div
+      class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-[#6A1B9A]/20 blur-[140px] rounded-full pointer-events-none">
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <!-- Encabezado -->
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <span class="text-[#CE93D8] text-xs font-semibold uppercase tracking-[0.25em]">Presentación Oficial</span>
+        <h2 class="font-display font-bold text-4xl sm:text-5xl text-white mt-3 mb-4">Nuestro Producto</h2>
+        <p class="text-gray-400 text-base sm:text-lg">
+          Conoce el envase oficial de <strong class="text-white">AQUOCAR</strong> y nuestra tarjeta informativa.
+        </p>
+      </div>
+
+      <!-- =================================================================
+           [AQUÍ INSERTA LOS LINKS DE LA IMAGEN DE LA TARJETA Y DEL PRODUCTO]
+           Reemplaza el atributo src="..." dentro de cada etiqueta <img>
+           con el enlace directo o nombre de archivo correspondiente.
+      ================================================================== -->
+      <div class="flex flex-col gap-10">
+
+        <!-- 1. TARJETA / ETIQUETA DEL PRODUCTO (ARRIBA, ANCHO COMPLETO PANORÁMICO) -->
+        <div
+          class="reveal bg-[#1A1A1A] border-2 border-[#6A1B9A]/60 hover:border-[#CE93D8] rounded-3xl p-5 sm:p-8 shadow-purple-card hover:shadow-purple-glow transition-all duration-300 group">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+            <span
+              class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#6A1B9A]/30 border border-[#CE93D8]/40 text-[#CE93D8] text-xs font-semibold uppercase tracking-wider">
+              <i class="fa-solid fa-id-card"></i> Tarjeta y Etiqueta Oficial
+            </span>
+            <span class="text-xs text-gray-400"><i class="fa-solid fa-magnifying-glass-plus mr-1"></i>Clic para
+              ampliar</span>
+          </div>
+
+          <!-- Contenedor panorámico adaptado para que la tarjeta se vea completa -->
+          <div onclick="openImageLightbox(this.querySelector('img').src, 'Tarjeta Oficial AQUOCAR')"
+            class="cursor-zoom-in w-full rounded-2xl bg-[#111111] border border-white/10 overflow-hidden relative flex items-center justify-center">
+            <!-- LINK IMAGEN DE LA TARJETA -->
+            <img src="Tarjeta.jpeg"
+              alt="Tarjeta Oficial AQUOCAR"
+              onerror="this.src='https://placehold.co/1280x600/111111/CE93D8?text=Inserta+aqu%C3%AD+el+link+de+la+Tarjeta'"
+              class="w-full h-auto max-h-[540px] object-contain block transition-transform duration-500 group-hover:scale-[1.01]" />
+            <span
+              class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-[#6A1B9A]/90 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+              <i class="fa-solid fa-magnifying-glass-plus text-sm"></i>
+            </span>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h3 class="font-display font-bold text-xl sm:text-2xl text-white">Ficha Técnica y Etiqueta AQUOCAR</h3>
+              <p class="text-sm text-gray-400 mt-1">Modo de empleo, ingredientes biodegradables, precauciones y contenido neto (500 ml).</p>
+            </div>
+            <a href="#contacto"
+              class="self-start sm:self-center shrink-0 px-5 py-2.5 rounded-xl bg-[#6A1B9A] hover:bg-white text-white hover:text-[#6A1B9A] text-xs font-semibold transition-colors">
+              Solicitar información
+            </a>
+          </div>
+        </div>
+
+        <!-- 2. IMAGEN DEL PRODUCTO (DEBAJO, CENTRADA EN FORMATO VERTICAL) -->
+        <div
+          class="reveal max-w-2xl w-full mx-auto bg-[#1A1A1A] border-2 border-[#6A1B9A]/60 hover:border-[#CE93D8] rounded-3xl p-5 sm:p-8 shadow-purple-card hover:shadow-purple-glow transition-all duration-300 group">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+            <span
+              class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#6A1B9A]/30 border border-[#CE93D8]/40 text-[#CE93D8] text-xs font-semibold uppercase tracking-wider">
+              <i class="fa-solid fa-bottle-droplet"></i> Envase Oficial • 500 ml
+            </span>
+            <span class="text-xs text-gray-400"><i class="fa-solid fa-magnifying-glass-plus mr-1"></i>Clic para
+              ampliar</span>
+          </div>
+
+          <!-- Contenedor vertical adaptado al póster del producto -->
+          <div onclick="openImageLightbox(this.querySelector('img').src, 'Producto Oficial AQUOCAR')"
+            class="cursor-zoom-in w-full rounded-2xl bg-[#111111] border border-white/10 overflow-hidden relative flex items-center justify-center">
+            <!-- LINK IMAGEN DEL PRODUCTO -->
+            <img src="producto.jpeg"
+              alt="Producto Oficial AQUOCAR"
+              onerror="this.src='https://placehold.co/750x1000/111111/CE93D8?text=Inserta+aqu%C3%AD+el+link+de+la+Imagen+del+Producto'"
+              class="w-full h-auto max-h-[720px] object-contain block transition-transform duration-500 group-hover:scale-[1.02]" />
+            <span
+              class="absolute bottom-3 right-3 w-10 h-10 rounded-full bg-[#6A1B9A]/90 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+              <i class="fa-solid fa-magnifying-glass-plus text-sm"></i>
+            </span>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-white/10 flex items-center justify-between gap-4">
+            <div>
+              <h3 class="font-display font-bold text-xl sm:text-2xl text-white">Shampoo Automotriz AQUOCAR</h3>
+              <p class="text-sm text-gray-400 mt-1">Fórmula concentrada biodegradable con acabado espejo • $80 MXN (500 ml).</p>
+            </div>
+            <div class="flex text-[#CE93D8] text-xs gap-0.5 shrink-0">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. CARACTERÍSTICAS E INSTRUCCIONES DE USO (RENOMBRADO)
+  ========================================================== -->
+  <section id="caracteristicas" class="py-24 bg-[#1A1A1A] relative border-t border-white/5">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
       <!-- Encabezado de Sección -->
       <div class="text-center max-w-3xl mx-auto mb-16 reveal">
         <span class="text-[#CE93D8] text-xs font-semibold uppercase tracking-[0.25em]">Ingeniería de Limpieza</span>
-        <h2 class="font-display font-bold text-4xl sm:text-5xl text-white mt-3 mb-4">Nuestro Producto</h2>
+        <h2 class="font-display font-bold text-4xl sm:text-5xl text-white mt-3 mb-4">Características y Modo de Uso</h2>
         <p class="text-gray-400 text-base sm:text-lg">
           Diseñado para entregar resultados profesionales desde la primera aplicación, cuidando cada detalle de tu
           vehículo y el entorno.
@@ -455,7 +552,7 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
         <!-- Tarjeta 1 -->
         <div
-          class="reveal bg-[#1A1A1A] border border-[#6A1B9A]/40 hover:border-[#CE93D8] rounded-3xl p-8 transition-all duration-300 hover:-translate-y-2.5 hover:shadow-purple-glow group">
+          class="reveal bg-[#111111] border border-[#6A1B9A]/40 hover:border-[#CE93D8] rounded-3xl p-8 transition-all duration-300 hover:-translate-y-2.5 hover:shadow-purple-glow group">
           <div
             class="w-16 h-16 rounded-2xl bg-[#6A1B9A]/25 group-hover:bg-[#6A1B9A] text-[#CE93D8] group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors duration-300">
             <i class="fa-solid fa-seedling"></i>
@@ -469,7 +566,7 @@
 
         <!-- Tarjeta 2 -->
         <div
-          class="reveal bg-[#1A1A1A] border border-[#6A1B9A]/40 hover:border-[#CE93D8] rounded-3xl p-8 transition-all duration-300 hover:-translate-y-2.5 hover:shadow-purple-glow group">
+          class="reveal bg-[#111111] border border-[#6A1B9A]/40 hover:border-[#CE93D8] rounded-3xl p-8 transition-all duration-300 hover:-translate-y-2.5 hover:shadow-purple-glow group">
           <div
             class="w-16 h-16 rounded-2xl bg-[#6A1B9A]/25 group-hover:bg-[#6A1B9A] text-[#CE93D8] group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors duration-300">
             <i class="fa-solid fa-wand-magic-sparkles"></i>
@@ -483,7 +580,7 @@
 
         <!-- Tarjeta 3 -->
         <div
-          class="reveal bg-[#1A1A1A] border border-[#6A1B9A]/40 hover:border-[#CE93D8] rounded-3xl p-8 transition-all duration-300 hover:-translate-y-2.5 hover:shadow-purple-glow group">
+          class="reveal bg-[#111111] border border-[#6A1B9A]/40 hover:border-[#CE93D8] rounded-3xl p-8 transition-all duration-300 hover:-translate-y-2.5 hover:shadow-purple-glow group">
           <div
             class="w-16 h-16 rounded-2xl bg-[#6A1B9A]/25 group-hover:bg-[#6A1B9A] text-[#CE93D8] group-hover:text-white flex items-center justify-center text-2xl mb-6 transition-colors duration-300">
             <i class="fa-solid fa-tags"></i>
@@ -499,7 +596,7 @@
       <!-- Subsección: Instrucciones de Uso Centradas -->
       <div class="max-w-4xl mx-auto">
         <div
-          class="reveal bg-gradient-to-br from-[#6A1B9A]/25 via-[#1A1A1A] to-[#1A1A1A] border border-[#6A1B9A]/50 rounded-3xl p-8 sm:p-10">
+          class="reveal bg-gradient-to-br from-[#6A1B9A]/25 via-[#111111] to-[#111111] border border-[#6A1B9A]/50 rounded-3xl p-8 sm:p-10">
           <div>
             <div class="flex flex-col items-center text-center mb-8">
               <span
@@ -515,7 +612,7 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <!-- Paso 1 -->
               <div
-                class="bg-[#111111]/90 border border-white/10 hover:border-[#CE93D8] rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1 flex items-start gap-4">
+                class="bg-[#1A1A1A]/90 border border-white/10 hover:border-[#CE93D8] rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1 flex items-start gap-4">
                 <div
                   class="w-10 h-10 shrink-0 rounded-xl bg-[#6A1B9A] text-white font-display font-bold text-lg flex items-center justify-center shadow-purple-glow">
                   1
@@ -529,7 +626,7 @@
 
               <!-- Paso 2 -->
               <div
-                class="bg-[#111111]/90 border border-white/10 hover:border-[#CE93D8] rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1 flex items-start gap-4">
+                class="bg-[#1A1A1A]/90 border border-white/10 hover:border-[#CE93D8] rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1 flex items-start gap-4">
                 <div
                   class="w-10 h-10 shrink-0 rounded-xl bg-[#6A1B9A] text-white font-display font-bold text-lg flex items-center justify-center shadow-purple-glow">
                   2
@@ -543,7 +640,7 @@
 
               <!-- Paso 3 -->
               <div
-                class="bg-[#111111]/90 border border-white/10 hover:border-[#CE93D8] rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1 flex items-start gap-4">
+                class="bg-[#1A1A1A]/90 border border-white/10 hover:border-[#CE93D8] rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1 flex items-start gap-4">
                 <div
                   class="w-10 h-10 shrink-0 rounded-xl bg-[#6A1B9A] text-white font-display font-bold text-lg flex items-center justify-center shadow-purple-glow">
                   3
@@ -557,7 +654,7 @@
 
               <!-- Paso 4 -->
               <div
-                class="bg-[#111111]/90 border border-white/10 hover:border-[#CE93D8] rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1 flex items-start gap-4">
+                class="bg-[#1A1A1A]/90 border border-white/10 hover:border-[#CE93D8] rounded-2xl p-5 transition-all duration-300 hover:-translate-y-1 flex items-start gap-4">
                 <div
                   class="w-10 h-10 shrink-0 rounded-xl bg-[#6A1B9A] text-white font-display font-bold text-lg flex items-center justify-center shadow-purple-glow">
                   4
@@ -583,10 +680,9 @@
   </section>
 
   <!-- =========================================================
-       5. FILOSOFÍA EMPRESARIAL (MISIÓN, VISIÓN Y VALORES)
+       6. FILOSOFÍA EMPRESARIAL (MISIÓN, VISIÓN Y VALORES)
   ========================================================== -->
-  <section id="filosofia" class="py-24 bg-[#1A1A1A] relative border-t border-white/5 overflow-hidden">
-    <!-- Detalle de fondo -->
+  <section id="filosofia" class="py-24 bg-[#111111] relative border-t border-white/5 overflow-hidden">
     <div class="absolute top-0 right-0 w-96 h-96 bg-[#6A1B9A]/15 rounded-full blur-[120px] pointer-events-none"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -595,9 +691,8 @@
         <h2 class="font-display font-bold text-4xl sm:text-5xl text-white mt-3">Nuestra Filosofía</h2>
       </div>
 
-      <!-- Misión y Visión (2 Tarjetas Elegantes) -->
+      <!-- Misión y Visión -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
-        <!-- Misión -->
         <div
           class="reveal-left bg-gradient-to-br from-[#6A1B9A] to-[#4A148C] rounded-3xl p-8 sm:p-10 shadow-purple-glow border border-[#CE93D8]/40 relative overflow-hidden">
           <i class="fa-solid fa-bullseye absolute -right-6 -bottom-6 text-9xl text-white/10 pointer-events-none"></i>
@@ -613,9 +708,8 @@
           </p>
         </div>
 
-        <!-- Visión 2029 -->
         <div
-          class="reveal-right bg-[#111111] rounded-3xl p-8 sm:p-10 border border-[#6A1B9A] shadow-purple-card relative overflow-hidden">
+          class="reveal-right bg-[#1A1A1A] rounded-3xl p-8 sm:p-10 border border-[#6A1B9A] shadow-purple-card relative overflow-hidden">
           <i class="fa-solid fa-eye absolute -right-6 -bottom-6 text-9xl text-[#6A1B9A]/15 pointer-events-none"></i>
           <div
             class="inline-flex items-center gap-2 bg-[#6A1B9A]/30 border border-[#CE93D8]/30 px-3.5 py-1.5 rounded-full text-[#CE93D8] text-xs font-semibold uppercase tracking-wider mb-5">
@@ -630,16 +724,15 @@
         </div>
       </div>
 
-      <!-- 5 Pilares (Valores en Cascada / Stagger) -->
+      <!-- 5 Pilares -->
       <div>
         <h3 class="font-display font-bold text-2xl sm:text-3xl text-center text-white mb-10 reveal">
           Nuestros 5 Pilares de Valor
         </h3>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
-          <!-- Valor 1: Calidad -->
           <div
-            class="reveal stagger-1 bg-[#111111] border border-white/10 hover:border-[#CE93D8] rounded-2xl p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow group">
+            class="reveal stagger-1 bg-[#1A1A1A] border border-white/10 hover:border-[#CE93D8] rounded-2xl p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow group">
             <div
               class="w-14 h-14 mx-auto rounded-2xl bg-[#6A1B9A]/25 group-hover:bg-[#6A1B9A] text-[#CE93D8] group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
               <i class="fa-solid fa-award"></i>
@@ -650,9 +743,8 @@
             </p>
           </div>
 
-          <!-- Valor 2: Responsabilidad -->
           <div
-            class="reveal stagger-2 bg-[#111111] border border-white/10 hover:border-[#CE93D8] rounded-2xl p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow group">
+            class="reveal stagger-2 bg-[#1A1A1A] border border-white/10 hover:border-[#CE93D8] rounded-2xl p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow group">
             <div
               class="w-14 h-14 mx-auto rounded-2xl bg-[#6A1B9A]/25 group-hover:bg-[#6A1B9A] text-[#CE93D8] group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
               <i class="fa-solid fa-earth-americas"></i>
@@ -663,9 +755,8 @@
             </p>
           </div>
 
-          <!-- Valor 3: Honestidad -->
           <div
-            class="reveal stagger-3 bg-[#111111] border border-white/10 hover:border-[#CE93D8] rounded-2xl p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow group">
+            class="reveal stagger-3 bg-[#1A1A1A] border border-white/10 hover:border-[#CE93D8] rounded-2xl p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow group">
             <div
               class="w-14 h-14 mx-auto rounded-2xl bg-[#6A1B9A]/25 group-hover:bg-[#6A1B9A] text-[#CE93D8] group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
               <i class="fa-solid fa-handshake"></i>
@@ -676,9 +767,8 @@
             </p>
           </div>
 
-          <!-- Valor 4: Pasión -->
           <div
-            class="reveal stagger-4 bg-[#111111] border border-white/10 hover:border-[#CE93D8] rounded-2xl p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow group">
+            class="reveal stagger-4 bg-[#1A1A1A] border border-white/10 hover:border-[#CE93D8] rounded-2xl p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow group">
             <div
               class="w-14 h-14 mx-auto rounded-2xl bg-[#6A1B9A]/25 group-hover:bg-[#6A1B9A] text-[#CE93D8] group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
               <i class="fa-solid fa-heart"></i>
@@ -689,9 +779,8 @@
             </p>
           </div>
 
-          <!-- Valor 5: Excelencia -->
           <div
-            class="reveal stagger-5 bg-[#111111] border border-white/10 hover:border-[#CE93D8] rounded-2xl p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow group sm:col-span-2 lg:col-span-1">
+            class="reveal stagger-5 bg-[#1A1A1A] border border-white/10 hover:border-[#CE93D8] rounded-2xl p-6 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow group sm:col-span-2 lg:col-span-1">
             <div
               class="w-14 h-14 mx-auto rounded-2xl bg-[#6A1B9A]/25 group-hover:bg-[#6A1B9A] text-[#CE93D8] group-hover:text-white flex items-center justify-center text-xl mb-4 transition-colors">
               <i class="fa-solid fa-star"></i>
@@ -707,9 +796,9 @@
   </section>
 
   <!-- =========================================================
-       6. PROVEEDORES CLAVE
+       7. PROVEEDORES CLAVE
   ========================================================== -->
-  <section id="proveedores" class="py-24 bg-[#111111] border-t border-white/5">
+  <section id="proveedores" class="py-24 bg-[#1A1A1A] border-t border-white/5">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-16 reveal">
         <span class="text-[#CE93D8] text-xs font-semibold uppercase tracking-[0.25em]">Aliados Estratégicos</span>
@@ -719,12 +808,9 @@
         </p>
       </div>
 
-      <!-- 4 Tarjetas: Fondo negro (#1A1A1A), texto blanco, borde morado (#6A1B9A) -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-
-        <!-- Proveedor 1 -->
         <div
-          class="reveal bg-[#1A1A1A] text-white border-2 border-[#6A1B9A] hover:border-[#CE93D8] rounded-3xl p-7 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 shadow-purple-card">
+          class="reveal bg-[#111111] text-white border-2 border-[#6A1B9A] hover:border-[#CE93D8] rounded-3xl p-7 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 shadow-purple-card">
           <div
             class="w-16 h-16 rounded-2xl bg-[#6A1B9A] text-white flex items-center justify-center text-2xl mb-5 shadow-purple-glow">
             <i class="fa-solid fa-droplet"></i>
@@ -733,9 +819,8 @@
           <p class="text-sm text-[#CE93D8] font-medium">Bases y materias primas</p>
         </div>
 
-        <!-- Proveedor 2 -->
         <div
-          class="reveal bg-[#1A1A1A] text-white border-2 border-[#6A1B9A] hover:border-[#CE93D8] rounded-3xl p-7 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 shadow-purple-card">
+          class="reveal bg-[#111111] text-white border-2 border-[#6A1B9A] hover:border-[#CE93D8] rounded-3xl p-7 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 shadow-purple-card">
           <div
             class="w-16 h-16 rounded-2xl bg-[#6A1B9A] text-white flex items-center justify-center text-2xl mb-5 shadow-purple-glow">
             <i class="fa-solid fa-screwdriver-wrench"></i>
@@ -744,9 +829,8 @@
           <p class="text-sm text-[#CE93D8] font-medium">Herramientas y componentes</p>
         </div>
 
-        <!-- Proveedor 3 -->
         <div
-          class="reveal bg-[#1A1A1A] text-white border-2 border-[#6A1B9A] hover:border-[#CE93D8] rounded-3xl p-7 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 shadow-purple-card">
+          class="reveal bg-[#111111] text-white border-2 border-[#6A1B9A] hover:border-[#CE93D8] rounded-3xl p-7 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 shadow-purple-card">
           <div
             class="w-16 h-16 rounded-2xl bg-[#6A1B9A] text-white flex items-center justify-center text-2xl mb-5 shadow-purple-glow">
             <i class="fa-solid fa-bottle-water"></i>
@@ -755,9 +839,8 @@
           <p class="text-sm text-[#CE93D8] font-medium">Botellas, atomizadores y tapas</p>
         </div>
 
-        <!-- Proveedor 4 -->
         <div
-          class="reveal bg-[#1A1A1A] text-white border-2 border-[#6A1B9A] hover:border-[#CE93D8] rounded-3xl p-7 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 shadow-purple-card">
+          class="reveal bg-[#111111] text-white border-2 border-[#6A1B9A] hover:border-[#CE93D8] rounded-3xl p-7 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 shadow-purple-card">
           <div
             class="w-16 h-16 rounded-2xl bg-[#6A1B9A] text-white flex items-center justify-center text-2xl mb-5 shadow-purple-glow">
             <i class="fa-solid fa-atom"></i>
@@ -765,7 +848,6 @@
           <h3 class="font-display font-bold text-xl text-white mb-2">Quimicatrejo</h3>
           <p class="text-sm text-[#CE93D8] font-medium">Químicos especializados</p>
         </div>
-
       </div>
     </div>
   </section>
@@ -785,9 +867,7 @@
         </p>
       </div>
 
-      <!-- 3 Tarjetas con íconos -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <!-- Tarjeta 1: Propietarios -->
         <div
           class="reveal bg-[#1A1A1A] border border-white/10 hover:border-[#CE93D8] rounded-3xl p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow">
           <div
@@ -801,7 +881,6 @@
           </p>
         </div>
 
-        <!-- Tarjeta 2: Lavados de autos -->
         <div
           class="reveal bg-[#1A1A1A] border border-white/10 hover:border-[#CE93D8] rounded-3xl p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow">
           <div
@@ -815,7 +894,6 @@
           </p>
         </div>
 
-        <!-- Tarjeta 3: Entusiastas del detailing -->
         <div
           class="reveal bg-[#1A1A1A] border border-white/10 hover:border-[#CE93D8] rounded-3xl p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-purple-glow">
           <div
@@ -833,7 +911,7 @@
   </section>
 
   <!-- =========================================================
-       8. CONTACTO (FORMULARIO INTERACTIVO + REDES)
+       9. CONTACTO (FORMULARIO INTERACTIVO + REDES)
   ========================================================== -->
   <section id="contacto" class="py-24 bg-[#1A1A1A] border-t border-white/5 relative overflow-hidden">
     <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-[#6A1B9A]/25 blur-[130px] rounded-full pointer-events-none">
@@ -842,7 +920,6 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
 
-        <!-- Información de Contacto y Botones Directos -->
         <div class="lg:col-span-5 reveal-left">
           <span class="text-[#CE93D8] text-xs font-semibold uppercase tracking-[0.25em]">Atención Personalizada</span>
           <h2 class="font-display font-bold text-4xl sm:text-5xl text-white mt-3 mb-4">Contáctanos</h2>
@@ -850,8 +927,6 @@
             ¿Quieres cotizar o adquirir nuestro producto? ¡Escríbenos!
           </p>
 
-          <!-- Botones directos de WhatsApp y Gmail -->
-          <!-- NOTA: Reemplaza "5210000000000" por tu número real de WhatsApp con código de país (ej. 5212291234567) -->
           <div class="space-y-4">
             <a href="https://wa.me/2872840915?text=Hola%20AQUOCAR,%20me%20interesa%20cotizar%20el%20shampoo%20para%20autos."
               target="_blank" rel="noopener noreferrer"
@@ -876,7 +951,6 @@
           </div>
         </div>
 
-        <!-- Formulario Interactivo -->
         <div class="lg:col-span-7 reveal-right">
           <form id="contact-form" novalidate
             class="bg-[#1A1A1A] border border-[#6A1B9A]/60 rounded-3xl p-8 sm:p-10 shadow-purple-card space-y-6">
@@ -918,12 +992,10 @@
   </section>
 
   <!-- =========================================================
-       11. FOOTER (PIE DE PÁGINA)
+       10. FOOTER (PIE DE PÁGINA)
   ========================================================== -->
   <footer class="bg-[#1A1A1A] text-white border-t-2 border-[#6A1B9A] py-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center text-center">
-
-      <!-- Marca y Copyright -->
       <div>
         <div class="flex items-center justify-center gap-2 mb-2">
           <span class="font-display font-bold text-xl tracking-wider text-white">AQUO<span
@@ -945,9 +1017,6 @@
 
   <!-- =========================================================
        BOTÓN FLOTANTE DE WHATSAPP
-       INSTRUCCIÓN: Cambia "5210000000000" en el atributo href por tu
-       número real con código de país (sin espacios ni signo +).
-       Ejemplo México: https://wa.me/5212291234567?text=...
   ========================================================== -->
   <a href="https://wa.me/2872840915?text=Hola%20AQUOCAR,%20me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20productos."
     target="_blank" rel="noopener noreferrer" aria-label="Contactar a AQUOCAR por WhatsApp"
@@ -955,6 +1024,26 @@
     <i class="fa-brands fa-whatsapp text-2xl"></i>
     <span class="hidden sm:inline font-semibold text-sm pr-1">WhatsApp</span>
   </a>
+
+  <!-- =========================================================
+       VISOR DE IMAGEN EN GRANDE (LIGHTBOX PARA PRODUCTO Y TARJETA)
+  ========================================================== -->
+  <div id="image-lightbox"
+    onclick="if (event.target === this) closeImageLightbox();"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4 sm:p-6 cursor-zoom-out">
+    <div class="relative max-w-xl w-full bg-[#1A1A1A] rounded-3xl p-3 sm:p-4 shadow-purple-glow border-2 border-[#CE93D8] cursor-default">
+      <button type="button"
+        onclick="closeImageLightbox()"
+        aria-label="Cerrar imagen ampliada"
+        class="absolute -top-4 -right-4 w-11 h-11 rounded-full bg-[#6A1B9A] hover:bg-white text-white hover:text-[#6A1B9A] border-2 border-white shadow-xl flex items-center justify-center text-lg transition-colors z-10">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img id="lightbox-img"
+        src=""
+        alt="Vista ampliada AQUOCAR"
+        class="w-full h-auto max-h-[82vh] object-contain rounded-2xl mx-auto block" />
+    </div>
+  </div>
 
   <!-- =========================================================
        MODAL DE CONFIRMACIÓN (SIN ALERT NATIVO)
@@ -986,9 +1075,30 @@
   </div>
 
   <!-- =========================================================
-       JAVASCRIPT VANILLA (INTERACTIVIDAD, SCROLL, ACORDEÓN, MODAL)
+       JAVASCRIPT VANILLA (INTERACTIVIDAD, SCROLL, LIGHTBOX, MODAL)
   ========================================================== -->
   <script>
+    function openImageLightbox(src, altText) {
+      const lightbox = document.getElementById('image-lightbox');
+      const img = document.getElementById('lightbox-img');
+      img.src = src;
+      img.alt = altText || 'AQUOCAR';
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+    }
+
+    function closeImageLightbox() {
+      const lightbox = document.getElementById('image-lightbox');
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeImageLightbox();
+      }
+    });
+
     document.addEventListener('DOMContentLoaded', () => {
       // 1. Header con efecto Glassmorphism al hacer scroll
       const header = document.getElementById('main-header');
@@ -1072,7 +1182,6 @@
         e.preventDefault();
         let isValid = true;
 
-        // Validar Nombre
         if (!nombreInput.value.trim()) {
           errorNombre.classList.remove('hidden');
           nombreInput.classList.add('border-[#CE93D8]');
@@ -1082,7 +1191,6 @@
           nombreInput.classList.remove('border-[#CE93D8]');
         }
 
-        // Validar Correo electrónico
         if (!emailInput.value.trim() || !validateEmail(emailInput.value.trim())) {
           errorEmail.classList.remove('hidden');
           emailInput.classList.add('border-[#CE93D8]');
@@ -1092,7 +1200,6 @@
           emailInput.classList.remove('border-[#CE93D8]');
         }
 
-        // Validar Mensaje
         if (!mensajeInput.value.trim()) {
           errorMensaje.classList.remove('hidden');
           mensajeInput.classList.add('border-[#CE93D8]');
@@ -1103,14 +1210,12 @@
         }
 
         if (isValid) {
-          // Mostrar modal emergente personalizado
           successModal.classList.remove('hidden');
           successModal.classList.add('flex');
           contactForm.reset();
         }
       });
 
-      // Cerrar modal
       const closeModal = () => {
         successModal.classList.add('hidden');
         successModal.classList.remove('flex');
